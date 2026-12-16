@@ -1,0 +1,119 @@
+<html>
+
+    <head>
+        <title>Contact</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        
+        <header>
+
+            <nav class="Nav">
+
+            <div class="NavFoto">
+                <img src="https://www.awicons.com/free-icons/download/application-icons/dragon-soft-icons-by-artua.com/png/512/User.png" alt="Logo.jpg" style="width:75px;height:75px;">
+            </div>
+
+            <div class="darkModeButton">
+                <button onclick="darkMode()">Dark Mode</button>
+            </div>
+
+            <div class="HamburgerMenu">
+                <div class="HamburgerMenuPopup"><table>
+
+                        <tr>
+                            <th>Item</th>
+                            <th>Prijs</th>
+                            <th>Beschrijving</th>
+                            <th>Bereidingstijd</th>
+                        </tr>
+
+                        <tr>
+                            <td>Hamburger</td>
+                            <td>€5,00</td>
+                            <td>Een hamburger met sla, tomaat en ui.</td>
+                            <td>10 minuten</td>
+                        </tr>
+
+                        <tr>
+                            <td>Cheeseburger</td>
+                            <td>€5,50</td>
+                            <td>Een hamburger met kaas, sla, tomaat en ui.</td>
+                            <td>10 minuten</td>
+                        </tr>
+
+                        <tr>
+                            <td>Frietjes</td>
+                            <td>€2,50</td>
+                            <td>Een frietjes met mayonaise, ketchup en curry.</td>
+                            <td>5 minuten</td>
+                        </tr>
+
+                        <tr>
+                            <td>Drank</td>
+                            <td>€1,50</td>
+                            <td>Een drank met Cola, Fanta of Sprite.</td>
+                            <td>1 minuut</td>
+                        </tr>
+
+                    </table>
+                    <button class="CloseHamburgerMenuButton" onclick="closeHamburgerMenu()">Sluiten</button>
+                </div>
+
+                <button class="ShowHamburgerMenuButton" onclick="showHamburgerMenu()">Hamburger Menu</button>
+
+                </div>
+            </div>
+
+            <div class="NavLinks">
+                <a href="Home.html">Home</a>
+                <a href="Vaardigheden.html">Vaardigheden</a>
+                <a href="Ambities.html">Ambities</a>
+                <a href="Contact.html">Contact</a>
+            </div>
+
+            </nav>
+            
+        </header>
+
+        <main class="Contact">
+
+            <article class="ContactTekst">
+            <h2>Heb je nog vragen?</h2>
+            <p>Neem contact met mij op! Ik sta klaar om je te helpen!</p>
+            </article>
+
+            <article class="ContactFormulier">
+            <form action="mailto:" method="post" enctype="text/plain">
+                <label for="name">Naam:</label>
+                <input type="text" id="name" name="name" required><br><br>
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email" required><br><br>
+                <label for="message">Bericht:</label><br>
+                <textarea id="message" name="message" rows="5" cols="30" required></textarea><br><br>
+                <input type="submit" value="Verzenden">
+            </form>
+            </article>
+
+        </main>
+
+        <footer class="Footer">
+
+            <div class="FooterLinks">
+                <a href="Contact.html">Contact</a>
+                <a href="Home.html">Over Mij</a>
+            </div>
+
+            <div class="FooterRechts">
+                <p>Copyright © 2026 Batu Ilgin</p>
+                <button class="cookieButton" onclick="cookiesButton()">Cookies</button> 
+            </div>
+
+        </footer>
+
+        <script src="Interact.JS"></script>
+
+    </body>
+
+</html>
