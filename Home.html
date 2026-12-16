@@ -1,0 +1,165 @@
+<html>
+
+    <head>
+        <title>Home</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+
+        <header>
+
+            <script>
+                const currentHour = new Date().getHours(); // Hiermee wordt de huidige uur van de dag opgehaald
+                let groet; // Hiermee wordt een variabele aangemaakt die de begroeting zal bevatten
+
+                if (currentHour < 12) { // Als het huidige uur kleiner is dan 12, wordt de begroeting "Goedemorgen!" 
+                    groet = "Goedemorgen!";
+                } else if (currentHour < 18) { // Als het huidige uur kleiner is dan 18, wordt de begroeting "Goedemiddag!" 
+                    groet = "Goedemiddag!";
+                } else if (currentHour < 24) { // Als het huidige uur kleiner is dan 24, wordt de begroeting "Goedenavond!" 
+                    groet = "Goedenavond!";
+                } else { // Anders wordt de begroeting "Goedenacht!" 
+                    groet = "Goedenacht!";
+                }
+
+                alert(groet); // Hiermee wordt de begroeting weergegeven in een pop-up venster
+            </script>
+
+            <nav class="Nav">
+
+            <div class="NavFoto">
+                <img src="https://www.awicons.com/free-icons/download/application-icons/dragon-soft-icons-by-artua.com/png/512/User.png" alt="Logo.jpg" style="width:75px;height:75px;">
+            </div>
+
+            <div class="darkModeButton">
+                <button onclick="darkMode()">Dark Mode</button> 
+            </div>
+
+            <div class="HamburgerMenu">
+                <div class="HamburgerMenuPopup"><table>
+
+                        <tr>
+                            <th>Item</th>
+                            <th>Prijs</th>
+                            <th>Beschrijving</th>
+                            <th>Bereidingstijd</th>
+                        </tr>
+
+                        <tr>
+                            <td>Hamburger</td>
+                            <td>€5,00</td>
+                            <td>Een hamburger met sla, tomaat en ui.</td>
+                            <td>10 minuten</td>
+                        </tr>
+
+                        <tr>
+                            <td>Cheeseburger</td>
+                            <td>€5,50</td>
+                            <td>Een hamburger met kaas, sla, tomaat en ui.</td>
+                            <td>10 minuten</td>
+                        </tr>
+
+                        <tr>
+                            <td>Frietjes</td>
+                            <td>€2,50</td>
+                            <td>Een frietjes met mayonaise, ketchup en curry.</td>
+                            <td>5 minuten</td>
+                        </tr>
+
+                        <tr>
+                            <td>Drank</td>
+                            <td>€1,50</td>
+                            <td>Een drank met Cola, Fanta of Sprite.</td>
+                            <td>1 minuut</td>
+                        </tr>
+
+                    </table>
+                    <button id="CloseHamburgerMenuButton" onclick="closeHamburgerMenu()">Sluiten</button>
+                </div>
+
+                <button class="ShowHamburgerMenuButton" onclick="showHamburgerMenu()">Hamburger Menu</button>
+
+                </div>
+            </div>
+
+            <div class="NavLinks">
+                <a href="Home.html">Home</a>
+                <a href="Vaardigheden.html">Vaardigheden</a>
+                <a href="Ambities.html">Ambities</a>
+                <a href="Contact.html">Contact</a>
+            </div>
+
+            </nav>
+            
+        </header>
+
+            
+
+        <main>
+
+            <section class="Intro">
+
+                <section class="IntroTekst">
+                    <h1>Batu Ilgin</h1>
+                    <p>Hallo, ik ben Batu Ilgin! Ik ben een student van de opleiding Software Developer op het Techniek College Rotterdam. Dit is mijn portfolio waarin ik mijn projecten, vaardigheden en opleidingen deel. Ik ben een gemotiveerde student die zich richt op het ontwikkelen van software en het oplossen van complexe problemen. Verder beheers ik de volgende talen: Nederlands, Engels en Turks.</p>
+                </section>
+
+                <section class="IntroFoto">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYyKHvlwlk5jVYZFoi-qdW1BcbvCwb3DvXgAV9b8lD8A&s=10" alt="Foto.jpg" style="width:600px;height:440px">
+                </section>
+
+            </section>
+            
+            <article class="Inhoud">
+
+                <article class="MijnProjecten">
+                    <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAACUCAMAAAANv/M2AAAAPFBMVEX///+Xl5eUlJSPj4+oqKjIyMjv7++goKDR0dH39/fLy8vs7OykpKScnJz8/Pza2tq4uLjj4+OxsbHAwMB6WrXiAAACiklEQVR4nO2c3Y6DIBBGFfC/aNH3f9d1K9rdi43MDBmazXeuTb4j4kBNh6oCAAAAAAAAAAD+PcO09PcsoS0t+mYe186m4F3zKdqTM6ZOwxi/lNZ9sSQrv7DbXNp4d7Yk5320m9LK1UAb55d18RnyJDvvE7uwczhFat/dUscbtGNZ6SY6d2M73LK4w9q4os5znB2Jhaxd4+XNSKXvw5RJejgszDPx+oX+Brzxrs9SLdvjgSdXsekhsTbWjIO+9MwoNr+1nXySUKWrUSa9V54uqEuHO6n7wfbSsSZLV+4cakPkbV0LrenSjT2iO/eg4S9vKyzzdOnpkDbPdqIRltWe1rLNC126Op8yPWweo7VwRWVIx/lhORPzWptEFYQhHaI0a1cdK6ZsS86QHjrDf8Rn3ipZGBnS83YMNa/cbvGOJb+PGdLXxKQW6p/V2i+CrRNHWrZpOm94468wHGnppunAPtjFmiNd9Tmk99Wca82Sbn0O6X2wmdWaJV097Z1PEsZrSg8u6cvfn1w7J94E4UlXQ0j4xvon4yrbgzClpYT4VvAWqELSVwFizY9S0ucCxfpUVUpalAtprVxIa+VCWisX0lq5kNbKhbRWLqS1ciGtlQtprVxIa+VCWisX0lq5kNbKhbRWLqS1ciGtlQtprVxIa+VCWisX0lq5kNbKhbRWLqS1ciGtlQtprVxIa+VCWisX0lq5kNbKhbRWLrUxOBfnH6hZ/+oltmDnYji7TnitDKRm91yE2H5ee14LF+lYgVz46MyelZnaP1hYbq8c46iMbM78mkU+lCSbs6QpkXj8y0c4kw7aycUeKD0jJPlIo1zUbhMfLvDd15RyeFQuPuoQKgAAAAAAAAAAIDtftSc161GNr5AAAAAASUVORK5CYII=" alt="folderfoto.jpg" style="width:50px;height:50px">
+                    <h2>Mijn Projecten</h2>
+                    <p>Ik heb geen eerder projecten afgerond. Desondanks ben ik bezig met het ontwikkelen van mijn eerste project in de vorm van een portfolio website.</p>
+                </article>
+
+                <article class="MijnOpleidingen">
+                    <img src="https://t4.ftcdn.net/jpg/20/47/80/31/360_F_2047803151_piM53Sa5PXIAISqlGGPmmzeDIlsFsl0v.jpg" alt="opl.jpg" style="width:50px;height:50px">
+                    <h2>Mijn Opleidingen</h2>
+                    <p>In mijn verleden heb ik 4 jaar lang een voortgezet onderwijs gevolgd op VWO niveau en daarna 1 jaar op de HAVO. Nu volg ik de opleiding Software Developer op het Techniek College Rotterdam.</p>
+                </article>
+
+                <article class="MijnDoelen">
+                    <img src="data:image/png;base64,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" alt="doel.jpg" style="width:50px;height:50px">
+                    <h2>Mijn Doelen</h2>
+                    <p>Mijn doelen zijn om een goede softwaredeveloper te worden en mijn vaardigheden verder uit te breiden. Nadat ik deze opleiding afgestudeerd heb, hoop ik een hogere ICT-opleiding te volgen op het HBO.</p>
+                </article>
+
+            </article>
+
+        </main>
+
+        <footer class="Footer">
+
+            <div class="FooterLinks">
+                <a href="Contact.html">Contact</a>
+                <a href="Home.html">Over Mij</a>
+            </div>
+
+            <div class="FooterRechts">
+                <p>Copyright © 2026 Batu Ilgin</p>
+                <button class="cookieButton" onclick="cookiesButton()">Cookies</button>
+                <script>
+                    function cookiesButton() { // cookiesButton is de naam van de functie
+                        if (confirm("Accepteer Cookies?")) { // Als je "ok" klikt dan...
+                            console.log("Cookies geaccepteerd!") // Geeft hij "Cookies geaccepteerd!" aan in de consolelog
+                        }   else { // Anders...
+                            console.log("Cookies geweigerd!") // Geeft hij "Cookies geweigerd!" aan in de consolelog
+                        }
+                    }
+                </script>
+            </div>
+
+        </footer>
+
+        <script src="Interact.JS"></script>
+
+    </body>
+    
+</html>
