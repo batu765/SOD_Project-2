@@ -1,0 +1,129 @@
+<html>
+
+    <head>
+        <title>Ambities</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        
+        <header>
+
+            <nav class="Nav">
+
+            <div class="NavFoto">
+                <img src="https://www.awicons.com/free-icons/download/application-icons/dragon-soft-icons-by-artua.com/png/512/User.png" alt="Logo.jpg" style="width:75px;height:75px;">
+            </div>
+
+            <div class="darkModeButton">
+                <button onclick="darkMode()">Dark Mode</button> 
+            </div>
+
+            <div class="HamburgerMenu">
+                <div class="HamburgerMenuPopup"><table>
+
+                        <tr>
+                            <th>Item</th>
+                            <th>Prijs</th>
+                            <th>Beschrijving</th>
+                            <th>Bereidingstijd</th>
+                        </tr>
+
+                        <tr>
+                            <td>Hamburger</td>
+                            <td>€5,00</td>
+                            <td>Een hamburger met sla, tomaat en ui.</td>
+                            <td>10 minuten</td>
+                        </tr>
+
+                        <tr>
+                            <td>Cheeseburger</td>
+                            <td>€5,50</td>
+                            <td>Een hamburger met kaas, sla, tomaat en ui.</td>
+                            <td>10 minuten</td>
+                        </tr>
+
+                        <tr>
+                            <td>Frietjes</td>
+                            <td>€2,50</td>
+                            <td>Een frietjes met mayonaise, ketchup en curry.</td>
+                            <td>5 minuten</td>
+                        </tr>
+
+                        <tr>
+                            <td>Drank</td>
+                            <td>€1,50</td>
+                            <td>Een drank met Cola, Fanta of Sprite.</td>
+                            <td>1 minuut</td>
+                        </tr>
+
+                    </table>
+                    <button class="CloseHamburgerMenuButton" onclick="closeHamburgerMenu()">Sluiten</button>
+                </div>
+
+                <button class="ShowHamburgerMenuButton" onclick="showHamburgerMenu()">Hamburger Menu</button>
+
+                </div>
+            </div>
+
+            <div class="NavLinks">
+                <a href="Home.html">Home</a>
+                <a href="Vaardigheden.html">Vaardigheden</a>
+                <a href="Ambities.html">Ambities</a>
+                <a href="Contact.html">Contact</a>
+            </div>
+
+            </nav>
+            
+        </header>
+
+        <main class="Amb">
+            <h1>Mijn Ambities</h1>
+            <p>Mijn ambitie is om mezelf tijdens de opleiding Software Developer op mbo niveau 4 zo goed mogelijk te ontwikkelen op het gebied van programmeren en softwareontwikkeling. Ik wil beter worden in verschillende programmeertalen en leren hoe ik zelfstandig en in teamverband professionele applicaties en websites kan ontwikkelen. Daarnaast wil ik mijn kennis uitbreiden op het gebied van databases, het oplossen van programmeerproblemen en het schrijven van nette en overzichtelijke code. Ook wil ik mezelf ontwikkelen op het gebied van samenwerken, communiceren en plannen. Ik vind het belangrijk om niet alleen technisch beter te worden, maar ook om goed te kunnen functioneren binnen een ontwikkelteam. Mijn doel is om mijn opleiding succesvol af te ronden en voldoende kennis en ervaring op te doen om later als software developer aan de slag te kunnen. Uiteindelijk wil ik blijven leren en mezelf blijven verbeteren, zodat ik kan meegroeien met de ontwikkelingen binnen de IT-sector.</p>
+
+            <p id="Countdown">Countdown naar stage start:</p>
+
+            <p id="timer"></p>
+            <script>
+                var countDownDate = new Date("Sep 4, 2028 08:00:00").getTime(); // Hier wordt de datum en tijd ingesteld waarop de countdown eindigt
+
+                var x = setInterval(function() { // Hier wordt een interval ingesteld die elke seconde de countdown update
+
+                    var now = new Date().getTime(); // Hier wordt de huidige datum en tijd opgehaald
+                    var distance = countDownDate - now; // Hier wordt het verschil tussen de einddatum en de huidige datum berekend
+
+                    var days = Math.floor(distance / (1000 * 60 * 60 * 24)); // Hier wordt het aantal dagen berekend
+                    var hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60)); // Hier wordt het aantal uren berekend
+                    var minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60)); // Hier wordt het aantal minuten berekend
+                    var seconds = Math.floor((distance % (1000 * 60)) / 1000); // Hier wordt het aantal seconden berekend
+
+                    document.getElementById("timer").innerHTML = days + "d " + hours + "h "
+                    + minutes + "m " + seconds + "s "; // Hier wordt de countdown weergegeven in het element met id="timer"
+
+                    if (distance < 0) { // Als de countdown voorbij is, wordt er een bericht weergegeven
+                        clearInterval(x);
+                        document.getElementById("timer").innerHTML = "Stage is begonnen!"; // Hier wordt het bericht weergegeven
+                    }
+                }, 1000);
+            </script>
+        </main>
+
+        <footer class="Footer">
+
+            <div class="FooterLinks">
+                <a href="Contact.html">Contact</a>
+                <a href="Home.html">Over Mij</a>
+            </div>
+
+            <div class="FooterRechts">
+                <p>Copyright © 2026 Batu Ilgin</p> 
+                <button class="cookieButton" onclick="cookiesButton()">Cookies</button> 
+            </div>
+
+        </footer>
+
+        <script src="Interact.JS"></script>
+
+    </body>
+
+</html>
